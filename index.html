@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>UPZ STREET</title>
+
+  <style>
+    .whatsapp-fixo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  font-size: 28px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.whatsapp-fixo:hover {
+  background: #1ebe5d;
+}
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      padding: 25px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .produto {
+      background: white;
+      border-radius: 14px;
+      padding: 15px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+      position: relative;
+    }
+
+    .produto img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    .produto h2 {
+      font-size: 17px;
+      margin: 12px 0 5px;
+    }
+
+    .produto p {
+      color: #666;
+      font-size: 14px;
+    }
+
+    .preco {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 10px 0;
+      color: black;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: black;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>UPZ STREET</h1>
+    <p>Moda urbana premium</p>
+  </header>
+
+  <section class="catalogo">
+
+    <div class="produto">
+      <img src="IMG_8002.png">
+      <h2>Camisa Premium</h2>
+      <p>Conforto e estilo urbano</p>
+      <p class="preco">R$ 79,90</p>
+      <button>Comprar</button>
+    </div>
+
+    <div class="produto">
+      <img src="tenis.jpg">
+      <h2>Tênis Casual</h2>
+      <p>Design moderno e confortável</p>
+      <p class="preco">R$ 199,90</p>
+      <button>Comprar</button>
+    </div>
+
+  </section>
+
+<a href="https://wa.me/5573999240479?text=Olá%20quero%20comprar"
+   class="whatsapp-fixo"
+   target="_blank">
+   💬
+</a>
+
+</body>
+</html>
